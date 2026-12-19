@@ -1,4 +1,4 @@
-# Learn-about-me-# 💫 About Me:
+# Learn-about-me- 💫
 ₍⑅ᐢ..ᐢ₎ <br>─── ⋆⋅☆⋅⋆ ──<br><br>* Basic's intro ::<br><br>⋆. 𐙚 ˚ Name: Jade/Koume/Mizuki<br>ᯓ★ Gender/Pronouns: Female || She/her<br>꩜ .ᐟ Languages: English & Indonesia<br>.𖥔 ݁ ˖ Birthday: 28th June<br><br>✦•┈๑⋅⋯ ≽^•⩊•^≼ ⋯⋅๑┈•✦<br><br>* Interest ::<br><br>ೃ⁀➷ Favourite Character: Choso & Yuji(jjk) , Muichiro, Giyuu, Tanjiro, & Shinobu (kny)<br>𓏵 Favourite Colour: Red,blue,black, and purple<br>˗ˏˋ ★ Favourite Music: In your room - by Julia wolf & First love/Late spring - by mitski<br>୭ ˚. ᵎᵎ Fandom: jjk, kny, pt, dw, adm, and many more cus i forgot. <br>ᝰ.ᐟ Favourite person: Chester/detectivecally<br><br>.ᐟ.ᐟ Hobbies?::<br><br>♪ 𝄞₊ Drawing<br>☆·˖  Animating<br>❀♡ Sleeping (if that counts)<br><br>/ᐠ - ˕ -マ☆.˳·˖✶𓆩𓁺𓆪✶˖·˳.<br><br>*𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬*<br><br>*ੈ✩ Pings?: Yes and its okay!<br>༺*. Friend Requests?: No, unless u asked me permission<br>✦๑° Do not: beg to accept ur friend request, do not dm me in discord without asking me<br>꒷⭑꒦ You can: ask me to draw a certain character if i accept request
 
 
